@@ -1,0 +1,28 @@
+simulator:
+  node_count: 50
+  grid_width: 1000.0
+  grid_height: 1000.0
+  transmission_range: 250.0
+  init_energy: 100.0
+  tx_energy_rate: 0.005
+  rx_energy_rate: 0.003
+  proc_energy_rate: 0.001
+  packet_size: 512
+  mobility_model: "gauss_markov"
+  max_speed: 15.0
+  gauss_markov_alpha: 0.75
+  random_waypoint_pause: 2.0
+
+optimization:
+  population_size: 10
+  max_iterations: 100
+  fitness_weights:
+    w_throughput: 0.30
+    w_pdr: 0.30
+    w_energy: 0.15
+    w_delay: 0.15
+    w_hop_count: 0.10
+  coa:
+    alpha: 0.5
+  dso:
+    call_range: 300.0

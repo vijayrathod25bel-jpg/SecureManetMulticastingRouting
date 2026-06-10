@@ -1,0 +1,13 @@
+datasets:
+  test_split_ratio: 0.20
+  random_seed: 42
+
+experiments:
+  routing:
+    simulation_times: [100, 200, 300, 400, 500, 600, 700, 800, 900, 1000]
+    attack_types: ["blackhole", "wormhole", "flooding", "dos", "dropping"]
+    source_node: 0
+    multicast_destinations: [12, 24, 36, 48]
+  scalability:
+    population_sizes: [10, 25, 50, 75, 100]
+    chromosome_lengths: [10, 25, 50, 75, 100]

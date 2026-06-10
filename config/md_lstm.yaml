@@ -1,0 +1,11 @@
+model:
+  sequence_length: 20
+  hidden_dim: 64
+  kernel_sizes: [3, 5, 7, 9]
+  conv_out_channels: 16
+  dilation: 2
+  dropout: 0.3
+  learning_rate: 0.001
+  batch_size: 64
+  epochs: 15
+  early_stopping_patience: 3
